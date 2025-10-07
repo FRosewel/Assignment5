@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Finn Rosewell </title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+  <h1>Contact</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Get in touch</h2>
+      <p>Email: <a href="frosewel@iu.edu">frosewel@iu.edu</a></p>
+      <p>LinkedIn: <a href="www.linkedin.com/in/finnrosewell">linkedin.com/in/finnrosewell</a></p>
+      <p>Github: <a href="https://github.com/FRosewel/FinnRosewellWebsite.git">github.com/FRosewel</a></p>
+
+      <form id="contactForm" action="thankyou.html" method="get" novalidate>
+        <div class="form-row">
+          <label for="firstName">First Name</label>
+          <input id="firstName" name="firstName" type="text" required>
+        </div>
+
+        <div class="form-row">
+          <label for="lastName">Last Name</label>
+          <input id="lastName" name="lastName" type="text" required>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+
+        <div class="form-row">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" minlength="8" required>
+        </div>
+
+        <div class="form-row">
+          <label for="confirmPassword">Confirm Password</label>
+          <input id="confirmPassword" name="confirmPassword" type="password" minlength="8" required>
+        </div>
+
+        <div class="form-row">
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+  <p>&copy; 2025 Finn Rosewell</p>
+    </div>
+  </footer>
+
+  <script src="js/form-validation.js"></script>
+</body>
+</html>
